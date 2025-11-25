@@ -1,2 +1,2 @@
 # ignaciaheyer
-My professional websit with resumeand recommended tools
+My professional website with resume and recommended tools
